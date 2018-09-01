@@ -18,3 +18,12 @@ To create web application using bootstrap framework
 
 
 ![https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP2/documentation/Screenshot%20(52).png?raw=true](https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP2/documentation/Screenshot%20(52).png?raw=true)
+
+Responsibility of Team member1: 50% of the code
+
+Responsibility of Team member2: 50% of the code
+
+Please find the Wiki link of Team member2: https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/wiki/Icp2
+
+For Reference:http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/state code/cityname.json
+Two letter state abbreviation codes:https://www.csi.cuny.edu/sites/default/files/pdf/administration/ops/2letterstabbrev.pdf
