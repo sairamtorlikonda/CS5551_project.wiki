@@ -1,3 +1,11 @@
+ase icp3
+name: venkata siva sai ram torlikonda
+class id: 54
+partneer
+name: uppalapati adisekhar raju
+class id:55
+partneer wiki link:
+
 Requirements:
 
  to create own necessary keys like nutririonix and ibm watson text to speech API's to complete the assignement
