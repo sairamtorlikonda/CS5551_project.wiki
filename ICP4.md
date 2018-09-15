@@ -24,11 +24,15 @@ Login Activity page:
 Login validation(It is showing an error for wrong credentials)
 ![https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(60).png?raw=true](https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(60).png?raw=true)
 
+Translate Activity page
 ![https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(61).png?raw=true](https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(61).png?raw=true)
 
+Translated from English to telugu
 ![https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(62).png?raw=true](https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(62).png?raw=true)
 
+Translated from English to tamil.
 ![https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(63).png?raw=true](https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(63).png?raw=true)
 
-
+Video url:
+[https://drive.google.com/open?id=1q3MdEPupvHmepHNBsuCGTrd8XzUElRwq](https://drive.google.com/open?id=1q3MdEPupvHmepHNBsuCGTrd8XzUElRwq)
  
