@@ -1,1 +1,19 @@
-[https://drive.google.com/open?id=1q3MdEPupvHmepHNBsuCGTrd8XzUElRwq](https://drive.google.com/open?id=1q3MdEPupvHmepHNBsuCGTrd8XzUElRwq)
+ase icp4
+name: venkata siva sai ram torlikonda
+class id: 54
+
+partner
+name: uppalapati adisekhar raju
+class id:55
+partneer wiki link:[https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/wiki/Icp3](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/wiki/Icp3)
+
+
+Requirements:
+1.Change the login username and password validation to your name and password
+
+2.Change the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to
+
+3.Create a logout button in translate page to take back the user to login page
+
+
+ 
