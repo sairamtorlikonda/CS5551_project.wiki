@@ -18,8 +18,10 @@ Requirements:
 
 Screenshots:
 
+Login Activity page:
 ![https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(59).png?raw=true](https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(59).png?raw=true)
 
+Login validation(It is showing an error for wrong credentials)
 ![https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(60).png?raw=true](https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(60).png?raw=true)
 
 ![https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(61).png?raw=true](https://github.com/sairamtorlikonda/CS5551_project/blob/master/ICP4/Documentation/Screenshot%20(61).png?raw=true)
